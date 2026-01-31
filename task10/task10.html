@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile Card</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            width: 300px;
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin: 10px 0 5px;
+        }
+
+        .bio {
+            font-size: 13px;
+            color: gray;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+        }
+
+        .info div {
+            flex: 1;
+        }
+
+        .info h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .info p {
+            margin: 3px 0 0;
+            font-size: 12px;
+            color: gray;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #007bff;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        @media (max-width: 400px) {
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="profile-img">
+
+    <h2>John Doe</h2>
+    <p class="bio">Frontend Developer | Tech Enthusiast</p>
+
+    <div class="info">
+        <div>
+            <h3>120</h3>
+            <p>Posts</p>
+        </div>
+        <div>
+            <h3>1K</h3>
+            <p>Followers</p>
+        </div>
+        <div>
+            <h3>180</h3>
+            <p>Following</p>
+        </div>
+    </div>
+
+    <button>Follow</button>
+</div>
+
+</body>
+</html>

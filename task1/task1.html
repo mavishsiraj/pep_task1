@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+
+<div id="container"></div>
+
+<script>
+    var container = document.getElementById("container");
+
+    var ul = document.createElement("ul");
+    container.appendChild(ul);
+
+    var li1 = document.createElement("li");
+    li1.innerText = "Taiba - 86";
+    li1.style.backgroundColor = "lightpink";
+
+    var li2 = document.createElement("li");
+    li2.innerText = "Anvesha - 90";
+    li2.style.backgroundColor = "lightblue";
+
+    var li3 = document.createElement("li");
+    li3.innerText = "faziya - 88";
+    li3.style.backgroundColor = "lightgreen";
+
+    ul.appendChild(li1);
+    ul.appendChild(li2);
+    ul.appendChild(li3);
+</script>
+
+</body>
+</html>
